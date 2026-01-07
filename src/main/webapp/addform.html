@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Apply License</title>
+<style>
+body{
+   background:#60a5fa;
+   height:100vh;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+}
+.card{
+   background:white;
+   padding:35px;
+   width:420px;
+   border-radius:15px;
+}
+input,button{
+   width:100%;
+   padding:12px;
+   margin-top:10px;
+}
+button{
+   background:#2563eb;
+   color:white;
+   border:none;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h2 align="center">Apply Driving License</h2>
+<form method="POST" action="add.do">
+<input name="licNo" placeholder="License Number">
+<input name="holderName" placeholder="Holder Name">
+<input type="date" name="dob">
+<input name="vehicleType" placeholder="Vehicle Type">
+<input type="date" name="expiryDate">
+<button>Apply License</button>
+</form>
+</div>
+</body>
+</html>
